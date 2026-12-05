@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Services - AppoinTix</title>
+<link rel="icon" type="image/jpeg" href="AppoinTix.jpg">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: #263445;
+}
+
+/* HEADER */
+header {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 15px 5%;
+    background: #07375D;
+    min-height: 100px;
+}
+
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: #078BC5;
+}
+
+/* CONTENT */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 35px 0;
+}
+
+.container h1 {
+    color: #163b60;
+    margin-bottom: 8px;
+}
+
+.container > p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* SERVICE CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 18px;
+    background: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.07);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 14px rgba(0,0,0,0.12);
+}
+
+/* IMAGE BOX */
+.image {
+    width: 100%;
+    height: 170px;
+    background: #eaf4fc;
+    border: 1px solid #d4e5f4;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 8px;
+}
+
+/* IMAGE SIZE FIX */
+.image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 5px;
+}
+
+/* CARD TEXT */
+.card h3 {
+    color: #07375D;
+    margin-top: 16px;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    min-height: 45px;
+}
+
+/* BOOK BUTTON */
+button {
+    background: #1769aa;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #07375D;
+}
+
+/* FOOTER */
+footer {
+    background: #07375D;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 25px;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+footer p {
+    margin-bottom: 12px;
+}
+
+footer h3 {
+    color: white;
+    margin-top: 15px;
+}
+
+/* SOCIAL MEDIA ICONS */
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.social-links a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.social-links a img {
+    width: 25px;
+    height: 25px;
+    max-width: 25px;
+    max-height: 25px;
+    object-fit: contain;
+    display: block;
+}
+
+.social-links a:hover {
+    transform: scale(1.12);
+    background: #dceeff;
+}
+
+/* COPYRIGHT */
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+/* TABLET */
+@media(max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    .logo {
+        position: static;
+        transform: none;
+    }
+
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+    .image {
+        height: 190px;
+    }
+
+    .social-links {
+        gap: 14px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <div class="logo">AppoinTix</div>
+
+    <nav class="menu">
+        <a href="index.html">Home</a>
+        <a href="about_us.html">About Us</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="products.html">Products</a>
+        <a href="contact_us.html">Contact Us</a>
+    </nav>
+
+</header>
+
+<!-- SERVICES CONTENT -->
+<main class="container">
+
+    <h1>Our Services</h1>
+    <p>Explore the services available for students.</p>
+
+    <section class="cards">
+
+        <!-- 1. ACADEMIC CONSULTATION -->
+        <div class="card">
+
+            <div class="image">
+                <img src="consulation.jpg"
+                     alt="Academic Consultation">
+            </div>
+
+            <h3>Academic Consultation</h3>
+
+            <p>
+                Discuss academic concerns and questions.
+            </p>
+
+            <button onclick="book('Academic Consultation')">
+                Book Now
+            </button>
+
+        </div>
+
+        <!-- 2. STUDENT RECORDS -->
+        <div class="card">
+
+            <div class="image">
+                <img src="education.jpg"
+                     alt="Student Records">
+            </div>
+
+            <h3>Student Records</h3>
+
+            <p>
+                Request assistance with student records.
+            </p>
+
+            <button onclick="book('Student Records')">
+                Book Now
+            </button>
+
+        </div>
+
+        <!-- 3. GUIDANCE CONSULTATION -->
+        <div class="card">
+
+            <div class="image">
+                <img src="guidance.jpg"
+                     alt="Guidance Consultation">
+            </div>
+
+            <h3>Guidance Consultation</h3>
+
+            <p>
+                Request guidance and consultation.
+            </p>
+
+            <button onclick="book('Guidance Consultation')">
+                Book Now
+            </button>
+
+        </div>
+
+        <!-- 4. ENROLLMENT ASSISTANCE -->
+        <div class="card">
+
+            <div class="image">
+                <img src="enrollment.jpg"
+                     alt="Enrollment Assistance">
+            </div>
+
+            <h3>Enrollment Assistance</h3>
+
+            <p>
+                Get assistance with enrollment concerns.
+            </p>
+
+            <button onclick="book('Enrollment Assistance')">
+                Book Now
+            </button>
+
+        </div>
+
+        <!-- 5. GENERAL INQUIRY -->
+        <div class="card">
+
+            <div class="image">
+                <img src="general.png"
+                     alt="General Inquiry">
+            </div>
+
+            <h3>General Inquiry</h3>
+
+            <p>
+                Ask other school-related questions.
+            </p>
+
+            <button onclick="book('General Inquiry')">
+                Book Now
+            </button>
+
+        </div>
+
+        <!-- 6. OTHER SERVICES -->
+        <div class="card">
+
+            <div class="image">
+                <img src="services.png"
+                     alt="Other Services">
+            </div>
+
+            <h3>Other Services</h3>
+
+            <p>
+                Request assistance with other services.
+            </p>
+
+            <button onclick="book('Other Services')">
+                Book Now
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <h2>AppoinTix</h2>
+
+    <p>Your Student Appointment System</p>
+
+    <h3>Follow us on Social Media</h3>
+
+    <div class="social-links">
+
+        <a href="https://www.facebook.com/profile.php?id=61597350984479"
+           target="_blank" rel="noopener noreferrer">
+            <img src="Facebook.jpg" alt="Facebook">
+        </a>
+
+        <a href="https://youtube.com/@clarkandfriends-x6q?si=C02fJ7WNXEJcaqo2"
+           target="_blank" rel="noopener noreferrer">
+            <img src="Youtube.png" alt="YouTube">
+        </a>
+
+         <a href="https://www.tiktok.com/@clark.and.friends"
+           target="_blank" rel="noopener noreferrer">
+            <img src="Tiktok.jpg" alt="TikTok">
+        </a>
+        
+        <a href="https://www.instagram.com/clar_kandfriends/"
+           target="_blank" rel="noopener noreferrer">
+            <img src="instagram.jpg" alt="Instagram">
+        </a>
+
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 AppoinTix. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<!-- BOOK NOW FUNCTION -->
+<script>
+
+function book(service) {
+
+    window.location.href =
+        "contact_us.html?service=" +
+        encodeURIComponent(service) +
+        "#contact-form";
+}
+
+</script>
+
+</body>
+</html>
